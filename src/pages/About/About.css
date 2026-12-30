@@ -1,0 +1,7 @@
+.about-timeline-node {
+  transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.about-timeline-item:hover .about-timeline-node {
+  transform: scale(1.25);
+}

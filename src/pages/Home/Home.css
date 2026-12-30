@@ -1,0 +1,12 @@
+.home-hero-backdrop {
+  will-change: transform;
+}
+
+.home-code-frame {
+  position: relative;
+  transition: border-color 160ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.home-code-frame:hover {
+  border-color: rgba(227, 59, 54, 0.55);
+}

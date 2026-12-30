@@ -1,0 +1,9 @@
+.education-cert-card {
+  transition:
+    border-color 120ms cubic-bezier(0.2, 0, 0, 1),
+    transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.education-cert-card:hover {
+  transform: translateY(-2px);
+}
