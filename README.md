@@ -1,19 +1,3 @@
-# Sakshi Kumari | Developer Portfolio
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Portfolio-Live-e53935?style=for-the-badge](https://img.shields.io/badge/Portfolio-Live-e53935?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Focus-AI%2FML-black?style=for-the-badge](https://img.shields.io/badge/Focus-AI%2FML-black?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Location-Udaipur%2C%20India-blue?style=for-the-badge](https://img.shields.io/badge/Location-Udaipur%2C%20India-blue?style=for-the-badge)" />
-\</p>
-
-\<h2 align="center">Model. Verify. Deploy.\</h2>
-
-\<p align="center">   My personal developer portfolio showcasing my journey in Applied AI/ML, intelligent systems, software development, and research. \</p>
-
-\<p align="center">   \<a href="[https://sakshi-portfolio-u7wv.vercel.app/](https://sakshi-portfolio-u7wv.vercel.app/)">🌐 Live Portfolio\</a> •   \<a href="[https://github.com/SakshiKumari271](https://github.com/SakshiKumari271)">GitHub\</a> •   \<a href="[https://www.linkedin.com/in/sakshisingh271/](https://www.linkedin.com/in/sakshisingh271/)">LinkedIn\</a> \</p>
-
----
-
 ## 👩‍💻 About Me
 
 Hi, I'm **Sakshi Kumari**, a Computer Science Engineering student passionate about building practical AI/ML systems and intelligent software solutions.
@@ -74,10 +58,4 @@ The portfolio is deployed using **Vercel**.
 - **LinkedIn:** [Sakshi Kumari](https://www.linkedin.com/in/sakshisingh271/)
 - **Portfolio:** [Visit Website](https://sakshi-portfolio-u7wv.vercel.app/)
 
----
 
-\<p align="center">
-&#x20; \<b>Building. Learning. Improving. Every Day.\</b>
-&#x20; \<br/>
-&#x20; Made with ❤️ by Sakshi Kumari
-\</p>
